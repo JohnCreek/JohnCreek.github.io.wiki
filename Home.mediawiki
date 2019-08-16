@@ -1,1 +1,3 @@
 # ## ### Welcome to the JohnCreek.github.io wiki!
+#1
+Rename .github/main.workflow to main.workflow
